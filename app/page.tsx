@@ -27,6 +27,7 @@ export default function Dashboard() {
             <OmniGrid
                 data={data}
                 columns={columns}
+                sizingMode="auto"
                 plugins={[
                     new SelectionPlugin(),
                     new SortingPlugin(),
