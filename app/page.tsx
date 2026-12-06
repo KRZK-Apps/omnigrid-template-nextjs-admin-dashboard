@@ -1,10 +1,10 @@
 "use client";
 
 import { Omnigrid } from "@omnigrid/react";
-import { useSelection } from "@omnigrid/selection-plugin";
-import { useSorting } from "@omnigrid/sorting-plugin";
-import { usePagination } from "@omnigrid/pagination-plugin";
-import { useQuickFilter } from "@omnigrid/quick-filter-plugin";
+import { SelectionPlugin } from "@omnigrid/selection-plugin";
+import { SortingPlugin } from "@omnigrid/sorting-plugin";
+import { PaginationPlugin } from "@omnigrid/pagination-plugin";
+import { QuickFilterPlugin } from "@omnigrid/quick-filter-plugin";
 
 const data = [
   { id: 1, name: "Alice", email: "alice@example.com", role: "Admin", status: "Active" },
@@ -21,18 +21,18 @@ const columns = [
 ];
 
 export default function Dashboard() {
-  const selection = useSelection();
-  const sorting = useSorting();
-  const pagination = usePagination({ pageSize: 10 });
-  const quickFilter = useQuickFilter();
-
   return (
     <main className="p-8">
       <h1 className="text-2xl font-bold mb-4">Admin Dashboard</h1>
       <Omnigrid
         data={data}
         columns={columns}
-        plugins={[selection, sorting, pagination, quickFilter]}
+        plugins={[
+          new SelectionPlugin(),
+          new SortingPlugin(),
+          new PaginationPlugin({ pageSize: 10 }),
+          new QuickFilterPlugin(),
+        ]}
       />
     </main>
   );
