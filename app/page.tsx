@@ -24,17 +24,19 @@ export default function Dashboard() {
     return (
         <main className="p-8">
             <h1 className="mb-4 text-2xl font-bold">Admin Dashboard</h1>
-            <OmniGrid
-                data={data}
-                columns={columns}
-                sizingMode="auto"
-                plugins={[
-                    new SelectionPlugin(),
-                    new SortingPlugin(),
-                    new PaginationPlugin({ pageSize: 10 }),
-                    new QuickFilterPlugin(),
-                ]}
-            />
+            <div className="h-150">
+                <OmniGrid
+                    data={data}
+                    columns={columns}
+                    sizingMode="fill"
+                    plugins={[
+                        new SelectionPlugin(),
+                        new SortingPlugin(),
+                        new PaginationPlugin({ pageSize: 10 }),
+                        new QuickFilterPlugin(),
+                    ]}
+                />
+            </div>
         </main>
     );
 }
