@@ -1,12 +1,10 @@
-export {
-    StatusBadgeRenderer,
-    RoleBadgeRenderer,
-    AvatarRenderer,
-    UserTooltipRenderer,
-    StorageBarRenderer,
-    LoginCountRenderer,
-    TwoFactorRenderer,
-    DateRenderer,
-    DepartmentRenderer,
-    NotesRenderer,
-} from "./cellRenderers";
+export { StatusBadgeRenderer } from "./StatusBadgeRenderer";
+export { RoleBadgeRenderer } from "./RoleBadgeRenderer";
+export { AvatarRenderer } from "./AvatarRenderer";
+export { UserTooltipRenderer } from "./UserTooltipRenderer";
+export { StorageBarRenderer } from "./StorageBarRenderer";
+export { LoginCountRenderer } from "./LoginCountRenderer";
+export { TwoFactorRenderer } from "./TwoFactorRenderer";
+export { DateRenderer } from "./DateRenderer";
+export { DepartmentRenderer } from "./DepartmentRenderer";
+export { NotesRenderer } from "./NotesRenderer";
